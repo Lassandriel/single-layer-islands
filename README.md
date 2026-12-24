@@ -16,6 +16,8 @@ so every island gets a free sky.
 - Trial chambers and amethyst geodes generate within the islands.
 - Ocean and river biomes from Hybrid Aquatic and Let's Do Blooming Nature are
   filled with water. Both mods are optional.
+- The deep sea trenches of Hybrid Aquatic no longer cut through the floor of
+  ocean islands. The trench biome itself stays.
 
 It only contains data files, no code.
 
@@ -26,6 +28,7 @@ It only contains data files, no code.
 | `data/single_layer_islands` | The noise that picks a layer for each area |
 | `data/aetherial_islands` | The five island layers, limited to their area |
 | `data/minecraft` | Noise settings, structure and geode changes |
+| `data/hybrid_aquatic` | Switches off the trench digging |
 
 ## Building
 
