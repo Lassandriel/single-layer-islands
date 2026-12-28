@@ -3,7 +3,7 @@ loaderVersion = "[1,)"
 license = "MIT"
 [[mods]]
 modId = "single_layer_islands"
-version = "0.11.2"
+version = "0.11.3"
 displayName = "Single Layer Islands"
 authors = "Lassandriel"
 credits = "Contains modified files from Aetherial Islands by Klinbee (MIT, see LICENSE_aetherial_islands.txt)."
