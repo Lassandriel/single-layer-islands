@@ -1,13 +1,25 @@
-modLoader = "lowcodefml"
-loaderVersion = "[1,)"
+modLoader = "javafml"
+loaderVersion = "[4,)"
 license = "MIT"
 [[mods]]
 modId = "single_layer_islands"
-version = "0.11.3"
+version = "0.12.0"
 displayName = "Single Layer Islands"
 authors = "Lassandriel"
 credits = "Contains modified files from Aetherial Islands by Klinbee (MIT, see LICENSE_aetherial_islands.txt)."
 description = "Turns the stacked layers of Aetherial Islands into one open layer of floating islands at changing heights."
+[[dependencies.single_layer_islands]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies.single_layer_islands]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
 [[dependencies.single_layer_islands]]
 modId = "mr_aetherial_islands"
 type = "required"

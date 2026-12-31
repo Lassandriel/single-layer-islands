@@ -3,48 +3,11 @@
  "argument": {
   "type": "minecraft:flat_cache",
   "argument": {
-   "type": "minecraft:min",
-   "argument1": {
-    "type": "minecraft:add",
-    "argument1": -0.2,
-    "argument2": {
-     "type": "minecraft:shifted_noise",
-     "noise": "aetherial_islands:islands",
-     "xz_scale": 0.85,
-     "y_scale": 0,
-     "shift_x": 8000,
-     "shift_y": 8000,
-     "shift_z": 8000
-    }
-   },
-   "argument2": {
-    "type": "minecraft:spline",
-    "spline": {
-     "coordinate": "single_layer_islands:height_selector",
-     "points": [
-      {
-       "location": -0.04,
-       "derivative": 0,
-       "value": -1.0
-      },
-      {
-       "location": 0.04,
-       "derivative": 0,
-       "value": 1.0
-      },
-      {
-       "location": 0.18,
-       "derivative": 0,
-       "value": 1.0
-      },
-      {
-       "location": 0.26,
-       "derivative": 0,
-       "value": -1.0
-      }
-     ]
-    }
-   }
+   "type": "single_layer_islands:island_layer",
+   "layer": 4,
+   "shift": 8000,
+   "noise": "aetherial_islands:islands",
+   "selector": "single_layer_islands:height_selector"
   }
  }
 }

@@ -19,12 +19,26 @@ so every island gets a free sky.
 - The deep sea trenches of Hybrid Aquatic no longer cut through the floor of
   ocean islands. The trench biome itself stays.
 
-It only contains data files, no code.
+## Settings
+
+The text above describes the defaults. All settings can be changed in the game
+under Mods > Single Layer Islands > Config, in
+`config/single_layer_islands-common.toml`, or with
+`/singlelayerislands settings`, `/singlelayerislands set <option> <value>` and
+`/singlelayerislands reset` (operators only).
+
+- Number, size and height of the islands, for new worlds only. Every world
+  remembers its own values in
+  `serverconfig/single_layer_islands-world.properties`.
+- Mineshafts, shipwrecks and trial chambers can be switched on or off.
 
 ## Source layout
 
-| Path below `src/main/resources` | Content |
+| Path | Content |
 |---|---|
+| `src/main/java` | The Java code: settings, command, and the density function that applies the settings to the islands |
+| `src/main/resources` | Mod metadata and the data files below |
+| `packs` | Small built-in data packs that switch off a structure |
 | `data/single_layer_islands` | The noise that picks a layer for each area |
 | `data/aetherial_islands` | The five island layers, limited to their area |
 | `data/minecraft` | Noise settings, structure and geode changes |
@@ -32,8 +46,12 @@ It only contains data files, no code.
 
 ## Building
 
+You need Python 3, a JDK 21 or newer, and a launcher folder in which NeoForge
+21.1.268 for Minecraft 1.21.1 is installed (the folder that contains
+`libraries` and `versions`).
+
 ```
-python build.py <output jar>
+python build.py <launcher folder> <output jar> [path to javac]
 ```
 
 ## License

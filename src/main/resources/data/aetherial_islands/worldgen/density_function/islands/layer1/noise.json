@@ -2,6 +2,12 @@
  "type": "minecraft:cache_once",
  "argument": {
   "type": "minecraft:flat_cache",
-  "argument": -1.0
+  "argument": {
+   "type": "single_layer_islands:island_layer",
+   "layer": 1,
+   "shift": 0,
+   "noise": "aetherial_islands:islands",
+   "selector": "single_layer_islands:height_selector"
+  }
  }
 }
